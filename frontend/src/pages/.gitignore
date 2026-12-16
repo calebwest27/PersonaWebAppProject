@@ -1,3 +1,4 @@
+
 # Logs
 logs
 *.log
@@ -7,29 +8,36 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Node
+node_modules/
+dist/
+dist-ssr/
 *.local
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# Environment variables and secrets
 .env
-# Python
+.env.*
+!.env.example
+
+# Python virtual environments
 venv/
 .venv/
 env/
-__pycache__/
-*.pyc
+Persona-venv/
 
-# Environment variables
-.env.*
-!.env.example
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo

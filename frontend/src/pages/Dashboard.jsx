@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import './Dashboard.css'
 
-const API = 'http://127.0.0.1:8000'
+const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 const MAX_IMAGE_SIZE = 1024 * 1024 // 1 MB per image
 const MAX_CONTENT_SIZE = 12 * 1024 * 1024 // leave room under MongoDB's 16 MB limit
 
