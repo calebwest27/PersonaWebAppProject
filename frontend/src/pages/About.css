@@ -1,0 +1,233 @@
+
+.about-page {
+  min-height: 100vh;
+  color: #f4f0fb;
+  background:
+    radial-gradient(ellipse at 85% 15%, rgba(57, 79, 145, 0.13), transparent 35%),
+    radial-gradient(ellipse at 10% 55%, rgba(112, 72, 155, 0.12), transparent 40%),
+    linear-gradient(135deg, #100d20, #151126 55%, #101323);
+  font-family: inherit;
+  overflow: hidden;
+}
+
+.about-page * {
+  box-sizing: border-box;
+}
+
+.about-nav {
+  width: min(1180px, 90%);
+  min-height: 88px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.about-logo {
+  color: #f4f0fb;
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -1.8px;
+  text-decoration: none;
+}
+
+.about-logo span {
+  color: #d6b779;
+}
+
+.about-nav nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.about-nav nav a {
+  color: #c8c1d6;
+  text-decoration: none;
+  font-size: 0.92rem;
+  transition: color 0.2s ease;
+}
+
+.about-nav nav a:hover {
+  color: #d6b779;
+}
+
+.about-signup {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 30px;
+  color: #21182e  !important;;
+  background: linear-gradient(110deg, #d6b779, #ead8a7);
+  text-decoration: none;
+  font-weight: 650;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.about-signup:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.07);
+}
+
+.about-page main {
+  width: min(1100px, 88%);
+  margin: 0 auto;
+}
+
+.about-hero {
+  text-align: center;
+  padding: 115px 20px 105px;
+}
+
+.about-kicker {
+  color: #d6b779;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.about-hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+  margin: 0 auto 24px;
+  font-weight: 750;
+}
+
+.about-hero h1 span {
+  background: linear-gradient(100deg, #d6b779, #f0dfb5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-hero > p:last-child {
+  max-width: 570px;
+  margin: 0 auto;
+  color: #bcb5cb;
+  font-size: 1.12rem;
+  line-height: 1.8;
+}
+
+.about-story {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 65px 55px;
+  border: 1px solid rgba(214, 183, 121, 0.15);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.about-story h2,
+.creator-text h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -1px;
+  margin: 0 0 24px;
+}
+
+.about-story > p:not(.about-kicker),
+.creator-text > p:not(.about-kicker) {
+  color: #bcb5cb;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.creator-section {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 75px;
+  padding: 125px 20px;
+}
+
+.creator-photo {
+  min-height: 390px;
+  border-radius: 25px;
+  border: 1px solid rgba(214, 183, 121, 0.2);
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(115, 91, 157, 0.25), transparent 65%),
+    linear-gradient(145deg, #211a35, #151326);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a69bb9;
+  font-size: 0.9rem;
+}
+
+.creator-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+  border-radius: 24px;
+  display: block;
+}
+
+.creator-text h2 {
+  margin-bottom: 20px;
+}
+
+.about-cta {
+  text-align: center;
+  padding: 65px 25px 85px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about-cta h2 {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  margin: 0 0 30px;
+  letter-spacing: -1px;
+}
+
+.about-footer {
+  padding: 25px;
+  text-align: center;
+  color: #827b96;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 700px) {
+  .about-nav {
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 0;
+  }
+
+  .about-nav nav {
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .about-hero {
+    padding: 85px 10px;
+  }
+
+  .about-story {
+    padding: 35px 25px;
+  }
+
+  .creator-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 85px 5px;
+  }
+
+  .creator-photo {
+    min-height: 320px;
+  }
+}
+
+.about-cta h2 span {
+  color: #d6b779;
+}
+
+.about-page span {
+  color: #d6b779;
+}

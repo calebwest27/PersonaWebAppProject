@@ -1,0 +1,125 @@
+
+.privacy-page {
+  min-height: 100vh;
+  color: #f8f6ff;
+  background:
+    radial-gradient(ellipse at 50% 10%, rgba(119, 74, 190, 0.18), transparent 45%),
+    linear-gradient(145deg, #100d20 0%, #151126 52%, #101323 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.privacy-nav {
+  width: min(1180px, 90%);
+  min-height: 88px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.privacy-nav .logo {
+  color: #fff;
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -1.8px;
+  text-decoration: none;
+}
+
+.privacy-nav .logo span {
+  color: #d6b779;
+}
+
+.privacy-home-link {
+  color: #c8c1d6;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.privacy-home-link:hover {
+  color: #d6b779;
+}
+
+.privacy-content {
+  width: min(760px, 90%);
+  flex: 1;
+  margin: 0 auto;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.privacy-kicker {
+  margin-bottom: 22px;
+  color: #d6b779;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 1.5px;
+}
+
+.privacy-content h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.12;
+  letter-spacing: -3px;
+}
+
+.privacy-content h1 span,
+.privacy-content h2 span {
+  color: #d6b779;
+}
+
+.privacy-content h2 {
+  margin: 20px 0 0;
+  color: #e5d9bd;
+  font-size: 25px;
+  font-weight: 550;
+}
+
+.privacy-content > p:not(.privacy-kicker) {
+  max-width: 540px;
+  margin: 20px auto 0;
+  color: #c5c0d5;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.privacy-home-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  padding: 13px 23px;
+  border-radius: 30px;
+  color: #21182e;
+  background: linear-gradient(110deg, #d6b779, #ead8a7);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.privacy-home-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+@media (max-width: 600px) {
+  .privacy-nav {
+    min-height: 75px;
+  }
+
+  .privacy-content h1 {
+    letter-spacing: -2px;
+  }
+
+  .privacy-content > p:not(.privacy-kicker) {
+    font-size: 15px;
+  }
+}
