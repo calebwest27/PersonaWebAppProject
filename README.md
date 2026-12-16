@@ -8,7 +8,9 @@ Persona is a full-stack web application that allows users to create and personal
 
 [**Visit Persona**](https://personawebappproject-frontend.onrender.com/)
 
-*Deployed using Render.*
+[**Backend API Documentation**](https://personawebappproject.onrender.com/docs)
+
+*Frontend and backend deployed using Render.*
 
 ## Running Locally
 
@@ -91,7 +93,10 @@ npm run dev
 Frontend: http://localhost:5173
 
 ### Notes
+
 Both the backend and frontend must be running simultaneously. A valid MongoDB connection is required for database functionality.
+
+The local environment variables must be configured separately from the deployed Render environment variables. Do not commit `.env` files or expose database credentials or secret keys.
 
 ## Features
 
